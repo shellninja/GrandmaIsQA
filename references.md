@@ -41,6 +41,14 @@ The technique behind watching the public record: fetch a page on a schedule, com
 https://github.com/dgtlmoon/changedetection.io
 An open-source, self-hostable page-change monitor, for anyone who'd rather not build the scraper. Its AI summary feature sends page content to a model provider, which is a Question 2 of its own.
 
+**Piebald-AI, claude-code-system-prompts.**
+https://github.com/Piebald-AI/claude-code-system-prompts
+"Read the build." The project pulls the prompt strings out of each npm release of Claude Code with a script and publishes them with a changelog. It comes from the team behind a commercial product, Piebald.
+
+**claude-trace, Mario Zechner. Described in Simon Willison, "claude-trace," June 2, 2025.**
+https://simonwillison.net/2025/Jun/2/claude-trace/
+"Record from inside." It works by patching the tool's fetch function and Node's HTTP library, then logging each request and response. The code on the "Two places to listen" slide is from this project, in the badlogic/lemmy repository.
+
 **Niklas Gruhn, "Don't be a meat proxy," August 3, 2026.**
 https://gruhn.me/blog/2026-08-03/
 The post behind "meat proxy": someone who pastes AI output into a chat or a pull request without reading or checking it.
