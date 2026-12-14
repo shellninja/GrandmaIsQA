@@ -55,9 +55,9 @@ Here's the path, drawn out. More in [`one-prompt.md`](one-prompt.md).
 
 ![One prompt, end to end: the five stages a prompt passes through](images/one-prompt.svg)
 
-Volunteers diff every release of that tool, and they've earned a thank-you. But a diff shows what shipped in the package, not when it got switched on. The rule's text was in the package. A flag on the vendor's side decided when it ran.
+Volunteers diff every release of tools like Claude Code, and they've earned a thank-you. But a diff shows what shipped in the package, not when it got switched on. The rule's text was in the package. A flag on the vendor's side decided when it ran. With the new pre-compiled Bun binary, it becomes even trickier to figure out!
 
-And it never refused us.
+And Claude Code never refused us after the change, because I never said "Like R-Type" or the flag was never enabled by Anthropic (likely). Career advice: data tells you when to panic - trust the data. Don't Panic!
 
 → Handout Question 1. Sources: [references, section 1](references.md#1-change).
 
