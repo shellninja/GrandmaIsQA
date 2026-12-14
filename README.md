@@ -2,7 +2,7 @@
 
 **How I Learned About AI Vendor Risk**
 
-David Hawthorne · BSides Birmingham · December 5, 2026
+David Hawthorne · BSides Birmingham, AL · December 5, 2026
 
 Didn't catch the talk? Here it is, part by part.
 
