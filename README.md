@@ -19,7 +19,7 @@ My son and I are learning AI together. From here on out, he's known as Gmoney. I
 
 As Peter Venkman put it in *Ghostbusters*: "dogs and cats living together."
 
-Then I had a scare, and then I got to thinking and I had more scares. And I said: this can't be the way it is.
+Then I had a scare, and then I got to thinking and I had more scares. And I said: this can't be the way it is like Ethan Hawke in the Antoine Fuqua film Training Day.
 
 An AI tool can behave differently tomorrow with no update on my side. How would I notice? What do I fall back to? How do I test the replacement before I trust it?
 
